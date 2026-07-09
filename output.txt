@@ -1,0 +1,5 @@
+Sinh vien co diem cao nhat la:
+Ho: Phạm Đăng
+Ten: Khoa
+Tuoi: 23
+Diem so: 9.80

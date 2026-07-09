@@ -1,0 +1,22 @@
+/*Nhap vao gia tri cua n nguyen duong, tinh tong sau va in ket qua ra man
+hinh.
+S=1^2+2^2+3^2+4^2+...+n^2.*/
+#include <stdio.h>
+#include <conio.h>
+#include <math.h>
+int tong (int n)
+{
+	int S=0;
+	for (int i=1; i<=n; i++)
+	S += i*i;            //pow(i,2)
+	printf ("Tong cua S la: %d", S);
+	return S;
+}
+int main ()
+{
+	int n;
+	printf ("Nhap so n la: ");
+	scanf ("%d",&n);
+	tong (n);
+	return 0;
+}

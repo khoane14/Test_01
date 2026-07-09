@@ -1,0 +1,6 @@
+Sinh vien co diem cao nhat la:
+MSSV: 2345
+Ho: Phạm Tuấn
+Ten: Khoa
+Tuoi: 223
+Diem so: 2.30
